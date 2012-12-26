@@ -28,3 +28,12 @@ Anonymous FTP is also available.
 * HD Camera: 720p 30 FPS with 92&deg; diagonal wide-angle lens
 
 More information can be found [here](http://ardrone2.parrot.com/media/uploads/caracteristiques_en/specifications/specifications_03.jpg) 
+
+# Software/Hardware Extensions
+Here's just some thoughts for extending functionality.
+
+## GPS
+Possible via the onboard USB 2.0 port.
+
+## 3G GSM/4G LTE Modem
+Possible via the onboard USB 2.0 port.
