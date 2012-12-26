@@ -30,6 +30,9 @@ Anonymous FTP is also available.
 
 More information can be found [here](http://ardrone2.parrot.com/media/uploads/caracteristiques_en/specifications/specifications_03.jpg) 
 
+### Onboard Serial
+The main board has an onboard serial connection, which is populated by a 0.1" pitch pin connector.  The port expects at least 3.3V to pickup a signal.  The port can be accessed via ```/dev/tty03```
+
 ### Linux Environment
 See [this](https://github.com/ablakely/zeppelin/wiki/Linux-Environment) page.
 
