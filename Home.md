@@ -17,4 +17,14 @@ Anonymous FTP is also available.
 | Wireless                                    | (Atheros?) Wireless B/G/N Chipset                      |
 
 ### Sensors
-* 3 axis gyroscope 2000&deg;
+* 3 axis gyroscope 2000&deg;/second precision
+* 3 axis accelerometer +-50mg precision
+* 3 axis magnetometer 6&deg; precision
+* Pressure sensor +/- 10 Pa precision
+* Ultrasound sensors for ground altitude measurement
+* 60fps vertical QVGA camera for ground speed measurement
+
+### Other Hardware
+* HD Camera: 720p 30 FPS with 92&deg; diagonal wide-angle lens
+
+More information can be found [here](http://ardrone2.parrot.com/media/uploads/caracteristiques_en/specifications/specifications_03.jpg) 
