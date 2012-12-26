@@ -26,6 +26,7 @@ Anonymous FTP is also available.
 
 ### Other Hardware
 * HD Camera: 720p 30 FPS with 92&deg; diagonal wide-angle lens
+* GPIO Interface (used for communicating with sensor/flight board)
 
 More information can be found [here](http://ardrone2.parrot.com/media/uploads/caracteristiques_en/specifications/specifications_03.jpg) 
 
