@@ -5,12 +5,6 @@ Zeppelin is a web interface/control system for the [Parrot AR.Drone 2.0](http://
 The AR.Drone 2.0 runs the Linux 2.9.32 kernel, and has a busybox shell which is accessible via telnet.
 Anonymous FTP is also available.
 
- 
-| Left align | Right align | Center align |
-|:-----------|------------:|:------------:|
-| This       |        This |     This     
-| column     |      column |    column    
-| will       |        will |     will     
-| be         |          be |      be      
-| left       |       right |    center    
-| aligned    |     aligned |   aligned
+|:-----------------------|-------------------------:|
+| CPU                    | 1GHz 32bit ARM Cortex A8 |
+| Video Coprocessor      | 800MHz DSP TMS320DMC64x  |
