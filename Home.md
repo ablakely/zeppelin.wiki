@@ -30,6 +30,9 @@ Anonymous FTP is also available.
 
 More information can be found [here](http://ardrone2.parrot.com/media/uploads/caracteristiques_en/specifications/specifications_03.jpg) 
 
+# Linux Environment
+See [this](https://github.com/ablakely/zeppelin/wiki/Linux-Environment) page.
+
 # Software/Hardware Extensions
 Here's just some thoughts for extending functionality.
 
