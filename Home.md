@@ -17,4 +17,4 @@ Anonymous FTP is also available.
 | Wireless                                    | (Atheros?) Wireless B/G/N Chipset                      |
 
 ### Sensors
-* 
+* 3 axis gyroscope 2000&deg;
