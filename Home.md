@@ -32,8 +32,8 @@ More information can be found [here](http://ardrone2.parrot.com/media/uploads/ca
 # Software/Hardware Extensions
 Here's just some thoughts for extending functionality.
 
-## GPS
+### GPS
 Possible via the onboard USB 2.0 port.
 
-## 3G GSM/4G LTE Modem
+### 3G GSM/4G LTE Modem
 Possible via the onboard USB 2.0 port.
