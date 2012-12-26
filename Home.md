@@ -9,3 +9,6 @@ Anonymous FTP is also available.
 |:--------------------------------------------|:-------------------------------------------------------|
 | CPU                                         | 1GHz 32bit ARM Cortex A8                               |
 | Video Coprocessor                           | 800MHz DSP TMS320DMC64x                                |
+| RAM                                         | 1GB DDR2 RAM @ 200MHz                                  |
+| USB                                         | 2.0                                                    |
+| Wireless                                    | (Atheros?) Wireless B/G/N Chipset                      |
