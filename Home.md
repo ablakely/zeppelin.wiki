@@ -33,7 +33,7 @@ More information can be found [here](http://ardrone2.parrot.com/media/uploads/ca
 ### Onboard Serial
 ![Serial Port](https://a248.e.akamai.net/camo.github.com/1d71d1a1cba044e5dfb3e3e563c7eae54e6b745e/687474703a2f2f696d6732342e696d616765736861636b2e75732f696d6732342f373834382f646961676361626c65666f726172323030312e6a7067)
 
-The main board has an onboard serial connection, which is populated by a 0.1" pitch pin connector.  The port expects at least 3.3V to pickup a signal.  The port can be accessed via ```/dev/tty03```
+The main board has an onboard serial connection, which is populated by a 0.1" pitch pin connector.  The port expects at least 3.3V to pickup a signal.  The port can be accessed via ```/dev/tty03```  More information can be found [here](https://gist.github.com/4152815).
 
 ### Linux Environment
 See [this](https://github.com/ablakely/zeppelin/wiki/Linux-Environment) page.
