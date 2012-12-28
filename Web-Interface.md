@@ -13,8 +13,8 @@ The web interface has keyboard bindings for flight controls.
 | Left   | Roll -          | Left        |
 | W      | Altitude +      | Up          |
 | S      | Altitude -      | Down        |
-| D      | Yaw +           | Turn Right  |
-| A      | Yaw -           | Turn Left   |
+| D      | Yaw +           | Spin Right  |
+| A      | Yaw -           | Spin Left   |
 
 ### Other Functions
 | Key       | Description                 |
