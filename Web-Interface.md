@@ -1,4 +1,6 @@
-# Controls
+## Controls
+The web interface has keyboard bindings for flight controls.
+
 | Key    | Action          | Description |
 |:-------|:----------------|:------------|
 | Up     | Pitch +         | Forward     |
