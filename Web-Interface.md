@@ -1,3 +1,6 @@
+# Web Interface
+One of the main focuses of the zeppelin project is to provide a web interface for accessing the drone and controlling it.  It can be used for scheduling flight routes, manual control, and controlling other features of the zeppelin autopilot.
+
 ## Controls
 The web interface has keyboard bindings for flight controls.
 
