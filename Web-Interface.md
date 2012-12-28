@@ -4,6 +4,7 @@ One of the main focuses of the zeppelin project is to provide a web interface fo
 ## Controls
 The web interface has keyboard bindings for flight controls.
 
+### Flight Control
 | Key    | Action          | Description |
 |:-------|:----------------|:------------|
 | Up     | Pitch +         | Forward     |
@@ -14,3 +15,8 @@ The web interface has keyboard bindings for flight controls.
 | S      | Altitude -      | Down        |
 | D      | Yaw +           | Turn Right  |
 | A      | Yaw -           | Turn Left   |
+
+### Other Functions
+| Key       | Description                 |
+|:----------|:----------------------------|
+| Space Bar | Toggles takeoff and landing |
