@@ -20,3 +20,7 @@ The web interface has keyboard bindings for flight controls.
 | Key       | Description                 |
 |:----------|:----------------------------|
 | Space Bar | Toggles takeoff and landing |
+| Q         | Captures an image           |
+| 1         | Switches to first camera    |
+| 2         | Switches to second camera   |
+| 3         | Switches to GPS map         |
