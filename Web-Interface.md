@@ -25,3 +25,4 @@ The web interface has keyboard bindings for flight controls.
 | 2         | Switches to second camera   |
 | 3         | Switches to GPS map         |
 | P         | Emergency Stop              |
+| O         | Toggles autopilot           |
