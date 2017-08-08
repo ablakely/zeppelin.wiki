@@ -2,7 +2,7 @@
 Zeppelin is a web interface/control system for the [Parrot AR.Drone 2.0](http://ardrone2.parrot.com).
 
 ## AR.Drone 2.0 Hardware
-![Drone](http://www.sussex-model-centre.co.uk/uploads/AR-Drone-2.0-b.jpg)
+![Drone](http://i.imgur.com/a/LtwJ5.jpg)
 
 The AR.Drone 2.0 runs the Linux 2.8.32 kernel, and has a busybox shell which is accessible via telnet.
 Anonymous FTP is also available.
